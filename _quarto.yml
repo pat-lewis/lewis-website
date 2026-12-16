@@ -5,11 +5,16 @@ project:
 website:
   title: "Pat's Website"
   navbar:
+    background: primary
+    search: true
     left:
       - href: index.qmd
         text: Home
       - href: about.qmd
         text: About
+    tools:
+      - icon: github
+        href: https://github.com/pat-lewis
 
 format:
   html:
