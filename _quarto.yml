@@ -5,7 +5,7 @@ project:
 website:
   title: "Pat's Website"
   navbar:
-    background: primary
+    background: secondary
     search: true
     left:
       - href: index.qmd
