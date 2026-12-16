@@ -8,10 +8,12 @@ website:
     background: secondary
     search: true
     left:
-      - href: index.qmd
-        text: Home
-      - href: about.qmd
-        text: About
+      - text: "Menu"
+        menu:
+        - href: index.qmd
+          text: Home
+        - href: about.qmd
+          text: About
     tools:
       - icon: github
         href: https://github.com/pat-lewis
