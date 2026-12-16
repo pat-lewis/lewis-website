@@ -1,6 +1,0 @@
----
-title: "About"
-format: html
----
-
-This is a place to describe myself.
