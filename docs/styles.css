@@ -1,0 +1,12 @@
+
+/* title banner formatting */
+.quarto-title-banner {
+  min-height: 450px;
+  background-size: cover;
+  background-position: center;
+}
+
+/* title banner formatting */
+.quarto-title-banner .quarto-title {
+  max-width: 900px;
+}
