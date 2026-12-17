@@ -4,6 +4,12 @@ project:
 
 website:
   title: "Pat's Website"
+  announcement: 
+    icon: info-circle
+    dismissable: true
+    content: "**Alert** - this website is under construction and information may not be accurate or complete."
+    type: primary
+    position: below-navbar
   navbar:
     background: secondary
     search: true
@@ -14,6 +20,8 @@ website:
           text: Home
         - href: about.qmd
           text: About
+        - href: cv/cv.qmd
+          text: Curriculum Vitae
     tools:
       - icon: github
         href: https://github.com/pat-lewis

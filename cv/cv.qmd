@@ -15,24 +15,46 @@ patlew\@uw.edu
 :::
 
 ## EDUCATION
-**Master of Science -- Aquatic and Fishery Sciences** <br> *University of Washington* [*Sep 2025 --- Present*]{.cvdate}
 
-- Investigating the distribution, abundance, and management of nonnative bass species in the context of Pacific salmon recovery.
+***Master of Science -- Aquatic and Fishery Sciences*** <br> *University of Washington* [*Sep 2025 --- Present*]{.cvdate} 
+
+- Investigating the distribution, abundance, and management of nonnative bass species in the context of Pacific salmon recovery. 
 - Expected submission date: May 2028
 
-**Bachelor of Science -- Environmental Science** <br> *University of Michigan* [*Sep 2015 --- May 2019*]{.cvdate}
-
+***Bachelor of Science -- Environmental Science*** <br> *University of Michigan* [*Sep 2015 --- May 2019*]{.cvdate}
 
 ## WORK EXPERIENCE {style="page-break-before: always"}
 
-### Data Scientist
+### Washington Department of Ecology \| Shoreline, WA
 
-***Freelance, Multiple Clients*** [Jan 2020 -- June 2021]{.cvdate}
+***Oil Spill Preparedness Planner*** [Nov 2024 -- June 2025]{.cvdate} 
 
-Providing data collection, pre-processing, exploratory analysis and modelling services to clients in the early R&D stages of developing data driven products. Projects include:
+- Develop geographic response plans to pre-identify sensitive resources at risk from oil spills and strategies to protect said resources. 
+- Build and maintain collaborative relationships with industry, Tribes, local governments, and other spill response partners throughout the state and region.
 
-- Data description and preliminary product feasibility insights for a start-up real estate bond platform; including assessing suitability of various property transaction databases for use in initial product prototype.
-- Development of statistical anomaly detection regimes and key historical insights from internet quality time-series data for use in parametric insurance products, including documenting analysis tools in an R package.
+### California Regional Water Quality Control Board \| Riverside, CA
+
+***Environmental Scientist*** [Sep 2021 -- May 2024]{.cvdate} 
+
+- Collected, synthesized, analyzed, and reported on water quality data for the Integrated Report pursuant to the Federal Clean Water Act Sections 303(d) and 305(b) which require the listing of impaired waters and development of Total Maximum Daily Loads (TMDLs) for impaired waterbodies. 
+- Performed field water quality sampling for freshwater harmful algal blooms (FHABs) and other common water quality parameters. 
+- Coordinated and led discussions in stakeholder meetings and technical workgroups.
+
+### California Department of Forestry and Fire Protection (Cal Fire) \| El Cajon, CA
+
+***Environmental Scientist*** [Dec 2019 -- Sep 2021]{.cvdate} 
+
+- Collected and analyzed data; reported on live fuel moistures critical to predicting fire behavior. 
+- Performed endangered species monitoring during fuel reduction and road dozing/grading activities. 
+- Prepared and reviewed California Environmental Quality Act permits related to fuel reduction projects.
+
+### University of California \| San Diego, CA
+
+***Lead Field Research Assistant*** [Jun 2019 -- Oct 2019]{.cvdate} 
+
+- Performed delineations for invasive Argentine ant populations via GIS/field sampling on San Clemente Island. 
+- Implemented the Argentine ant eradication program and monitored post-treatment impacts on native ant species. 
+- Studied and implemented the theories of island biogeography and invasion ecology.
 
 ::: no-print
 ## PRESENTATIONS AND WORKSHOPS

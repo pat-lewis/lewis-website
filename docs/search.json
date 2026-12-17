@@ -12,5 +12,40 @@
     "title": "Pat’s Website",
     "section": "",
     "text": "Hello world! My name is Pat(rick) Lewis. I am currently a graduate student at the University of Washington - School of Aquatic and Fishery Sciences. You have found yourself on my personal (mostly professional) website where you can access information related to my current research and career related pursuits."
+  },
+  {
+    "objectID": "cv/cv.html",
+    "href": "cv/cv.html",
+    "title": "Curriculum Vitae",
+    "section": "",
+    "text": "patlew@uw.edu"
+  },
+  {
+    "objectID": "cv/cv.html#education",
+    "href": "cv/cv.html#education",
+    "title": "Curriculum Vitae",
+    "section": "EDUCATION",
+    "text": "EDUCATION\nMaster of Science – Aquatic and Fishery Sciences  University of Washington Sep 2025 — Present\n\nInvestigating the distribution, abundance, and management of nonnative bass species in the context of Pacific salmon recovery.\nExpected submission date: May 2028\n\nBachelor of Science – Environmental Science  University of Michigan Sep 2015 — May 2019"
+  },
+  {
+    "objectID": "cv/cv.html#work-experience",
+    "href": "cv/cv.html#work-experience",
+    "title": "Curriculum Vitae",
+    "section": "WORK EXPERIENCE",
+    "text": "WORK EXPERIENCE\n\nWashington Department of Ecology | Shoreline, WA\nOil Spill Preparedness Planner Nov 2024 – June 2025\n\nDevelop geographic response plans to pre-identify sensitive resources at risk from oil spills and strategies to protect said resources.\nBuild and maintain collaborative relationships with industry, Tribes, local governments, and other spill response partners throughout the state and region.\n\n\n\nCalifornia Regional Water Quality Control Board | Riverside, CA\nEnvironmental Scientist Sep 2021 – May 2024\n\nCollected, synthesized, analyzed, and reported on water quality data for the Integrated Report pursuant to the Federal Clean Water Act Sections 303(d) and 305(b) which require the listing of impaired waters and development of Total Maximum Daily Loads (TMDLs) for impaired waterbodies.\nPerformed field water quality sampling for freshwater harmful algal blooms (FHABs) and other common water quality parameters.\nCoordinated and led discussions in stakeholder meetings and technical workgroups.\n\n\n\nCalifornia Department of Forestry and Fire Protection (Cal Fire) | El Cajon, CA\nEnvironmental Scientist Dec 2019 – Sep 2021\n\nCollected and analyzed data; reported on live fuel moistures critical to predicting fire behavior.\nPerformed endangered species monitoring during fuel reduction and road dozing/grading activities.\nPrepared and reviewed California Environmental Quality Act permits related to fuel reduction projects.\n\n\n\nUniversity of California | San Diego, CA\nLead Field Research Assistant Jun 2019 – Oct 2019\n\nPerformed delineations for invasive Argentine ant populations via GIS/field sampling on San Clemente Island.\nImplemented the Argentine ant eradication program and monitored post-treatment impacts on native ant species.\nStudied and implemented the theories of island biogeography and invasion ecology."
+  },
+  {
+    "objectID": "cv/cv.html#presentations-and-workshops",
+    "href": "cv/cv.html#presentations-and-workshops",
+    "title": "Curriculum Vitae",
+    "section": "PRESENTATIONS AND WORKSHOPS",
+    "text": "PRESENTATIONS AND WORKSHOPS\n\nTalk: Misadventures with Reproducibility in R (30 Nov 2022, R Ladies Melbourne Meetup)\nTalk: Designing R Packages (4 Oct 2022, Monash EBS Data Science Research Software Study Group)\nTalk: Quarto Websites as Research Compendiums (16 Aug 2022, Monash EBS Data Science Research Software Study Group)\nWorkshop: Writing academic papers with Rmarkdown and friends (9 Aug 2022, Monash University)"
+  },
+  {
+    "objectID": "cv/cv.html#references",
+    "href": "cv/cv.html#references",
+    "title": "Curriculum Vitae",
+    "section": "References",
+    "text": "References\nAvailable upon request"
   }
 ]
