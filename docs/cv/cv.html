@@ -23,7 +23,27 @@ ul.task-list li input[type="checkbox"] {
   margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
   vertical-align: middle;
 }
-</style>
+/* CSS for citations */
+div.csl-bib-body { }
+div.csl-entry {
+  clear: both;
+  margin-bottom: 0em;
+}
+.hanging-indent div.csl-entry {
+  margin-left:2em;
+  text-indent:-2em;
+}
+div.csl-left-margin {
+  min-width:2em;
+  float:left;
+}
+div.csl-right-inline {
+  margin-left:2em;
+  padding-left:1em;
+}
+div.csl-indent {
+  margin-left: 2em;
+}</style>
 
 
 <script src="../site_libs/quarto-nav/quarto-nav.js"></script>
@@ -119,6 +139,9 @@ ul.task-list li input[type="checkbox"] {
 </div>
       </div> <!-- /container-fluid -->
     </nav>
+  <div id="quarto-announcement" data-announcement-id="f0d911038abda3cc7877adb2b2f4bb88" class="alert alert-primary hidden"><i class="bi bi-info-circle quarto-announcement-icon"></i><div class="quarto-announcement-content">
+<p><strong>Alert</strong> - this website is under construction and information may not be accurate or complete.</p>
+</div><i class="bi bi-x-lg quarto-announcement-action"></i></div>
 </header>
 <!-- content -->
 <div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article page-navbar">
@@ -137,10 +160,10 @@ ul.task-list li input[type="checkbox"] {
   <li><a href="#california-department-of-forestry-and-fire-protection-cal-fire-el-cajon-ca" id="toc-california-department-of-forestry-and-fire-protection-cal-fire-el-cajon-ca" class="nav-link" data-scroll-target="#california-department-of-forestry-and-fire-protection-cal-fire-el-cajon-ca">California Department of Forestry and Fire Protection (Cal Fire) | El Cajon, CA</a></li>
   <li><a href="#university-of-california-san-diego-ca" id="toc-university-of-california-san-diego-ca" class="nav-link" data-scroll-target="#university-of-california-san-diego-ca">University of California | San Diego, CA</a></li>
   </ul></li>
-  <li><a href="#presentations-and-workshops" id="toc-presentations-and-workshops" class="nav-link" data-scroll-target="#presentations-and-workshops">PRESENTATIONS AND WORKSHOPS</a></li>
-  <li><a href="#references" id="toc-references" class="nav-link" data-scroll-target="#references">References</a></li>
+  <li><a href="#publications" id="toc-publications" class="nav-link" data-scroll-target="#publications">PUBLICATIONS</a></li>
+  <li><a href="#presentations" id="toc-presentations" class="nav-link" data-scroll-target="#presentations">PRESENTATIONS</a></li>
   </ul>
-<div class="quarto-alternate-formats"><h2>Other Formats</h2><ul><li><a href="cv.pdf"><i class="bi bi-file-pdf"></i>PDF</a></li></ul></div></nav>
+</nav>
     </div>
 <!-- main -->
 <main class="content" id="quarto-document-content">
@@ -164,9 +187,7 @@ ul.task-list li input[type="checkbox"] {
 </header>
 
 
-<div class="print-only contact-block">
-<p>patlew@uw.edu</p>
-</div>
+<p><a href="cv.pdf">Download PDF</a></p>
 <section id="education" class="level2">
 <h2 class="anchored" data-anchor-id="education">EDUCATION</h2>
 <p><strong><em>Master of Science – Aquatic and Fishery Sciences</em></strong> <br> <em>University of Washington</em> <span class="cvdate"><em>Sep 2025 — Present</em></span></p>
@@ -176,8 +197,8 @@ ul.task-list li input[type="checkbox"] {
 </ul>
 <p><strong><em>Bachelor of Science – Environmental Science</em></strong> <br> <em>University of Michigan</em> <span class="cvdate"><em>Sep 2015 — May 2019</em></span></p>
 </section>
-<section id="work-experience" class="level2" style="page-break-before: always">
-<h2 style="page-break-before: always" class="anchored" data-anchor-id="work-experience">WORK EXPERIENCE</h2>
+<section id="work-experience" class="level2">
+<h2 class="anchored" data-anchor-id="work-experience">WORK EXPERIENCE</h2>
 <section id="washington-department-of-ecology-shoreline-wa" class="level3">
 <h3 class="anchored" data-anchor-id="washington-department-of-ecology-shoreline-wa">Washington Department of Ecology | Shoreline, WA</h3>
 <p><strong><em>Oil Spill Preparedness Planner</em></strong> <span class="cvdate">Nov 2024 – June 2025</span></p>
@@ -214,21 +235,25 @@ ul.task-list li input[type="checkbox"] {
 </ul>
 </section>
 </section>
-<section id="presentations-and-workshops" class="level2 no-print">
-<h2 class="anchored" data-anchor-id="presentations-and-workshops">PRESENTATIONS AND WORKSHOPS</h2>
-<ul>
-<li>Talk: <a href="https://github.com/cynthiahqy/rladies-2022-11">Misadventures with Reproducibility in R</a> (30 Nov 2022, R Ladies Melbourne Meetup)</li>
-<li>Talk: <a href="https://github.com/cynthiahqy/design-r-magic_2022-10">Designing R Packages</a> (4 Oct 2022, Monash EBS Data Science Research Software Study Group)</li>
-<li>Talk: <a href="https://github.com/cynthiahqy/quarto-wiki-template">Quarto Websites as Research Compendiums</a> (16 Aug 2022, Monash EBS Data Science Research Software Study Group)</li>
-<li>Workshop: <a href="https://www.cynthiahqy.com/posts/r-markdown-and-friends/">Writing academic papers with Rmarkdown and friends</a> (9 Aug 2022, Monash University)</li>
-</ul>
+<section id="publications" class="level2">
+<h2 class="anchored" data-anchor-id="publications">PUBLICATIONS</h2>
+<div id="refs" class="references csl-bib-body hanging-indent" data-entry-spacing="0" data-line-spacing="2" role="list">
+<div id="ref-swrcb2024integrated" class="csl-entry" role="listitem">
+California State Water Resources Control Board. (2024). <em>2024 integrated report for <span>Clean Water Act</span> sections 303(d) and 305(b)</em>.
+</div>
+<div id="ref-lewis2026multipredator" class="csl-entry" role="listitem">
+Lewis, P. G., Winkowski, J. J., Crosson, L. M., &amp; Olden, J. D. (2026). <em>Multi-predator riverscapes: Native and nonnative piscivore distributions across salmon-bearing habitats in the <span>Chehalis River</span>, <span>Washington</span></em> [Manuscript submitted for publication]. <span>School of Aquatic and Fishery Sciences</span>, University of Washington.
+</div>
+</div>
 </section>
-<section id="references" class="level2 print-only">
-<h2 class="anchored" data-anchor-id="references">References</h2>
-<p>Available upon request</p>
-</section>
+<section id="presentations" class="level2">
+<h2 class="anchored" data-anchor-id="presentations">PRESENTATIONS</h2>
+<p>Lewis, P.G. Investigating the distribution, abundance, and management of nonnative fishes with molecular tools. Oral presentation, Graduate Student Symposium, Seattle, WA, November 2026.</p>
+<p>Lewis, P.G. Developing an eDNA mass balance index to estimate reach-wide riverine fish abundances. Oral presentation, Global eDNA Conference, Seattle, WA, October 2026.</p>
+<p>Barry B., <strong>Lewis P.G.</strong> 2024 California Integrated Report: Santa Ana Region. Oral presentation, Santa Ana Regional Water Quality Control Board, Anaheim, CA, February 2023.</p>
 
 
+</section>
 
 </main> <!-- /main -->
 <script id="quarto-html-after-body" type="application/javascript">

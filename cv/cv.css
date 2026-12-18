@@ -29,6 +29,11 @@ from: https://github.com/quarto-dev/quarto-cli/discussions/2538#discussioncommen
         content: counter(page)
       }
   }
+  
+  .hanging-indent p {
+  padding-left: 0.5in;
+  text-indent: -0.5in;
+  }
   .no-print {
       display: none;
   }

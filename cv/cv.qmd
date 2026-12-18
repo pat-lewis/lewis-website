@@ -2,39 +2,55 @@
 title: "Curriculum Vitae"
 format:
   html:
-    toc: true
-  pdf:
-    author: Patrick G. Lewis
-    pdf-engine: weasyprint
-css: cv.css
-format-links: [pdf]
+    css: cv.css
+  typst:
+    papersize: us-letter
+    margin: {x: 2cm, y: 1.6cm}
+    fontsize: 10.5pt
+    mainfont: "New Computer Modern"
+    citeproc: true
+    include-in-header:
+      text: |
+        #show heading.where(level: 1): it => block(below: 0.7em)[
+          #text(weight: "bold")[#smallcaps(it.body)]
+          #v(-0.65em) #line(length: 100%, stroke: 0.6pt)
+        ]
+format-links: false
+bibliography: publications.bib
+csl: apa.csl
+nocite: |
+  @*
 ---
 
-::: {.print-only .contact-block}
+::: {.content-visible when-format="html"}
+[Download PDF](cv.pdf)
+:::
+
+::: {.content-visible when-format="typst"}
 patlew\@uw.edu
 :::
 
 ## EDUCATION
 
-***Master of Science -- Aquatic and Fishery Sciences*** <br> *University of Washington* [*Sep 2025 --- Present*]{.cvdate} 
+***Master of Science -- Aquatic and Fishery Sciences*** <br> *University of Washington* `#h(1fr)`{=typst}[*Sep 2025 --- Present*]{.cvdate} 
 
 - Investigating the distribution, abundance, and management of nonnative bass species in the context of Pacific salmon recovery. 
 - Expected submission date: May 2028
 
-***Bachelor of Science -- Environmental Science*** <br> *University of Michigan* [*Sep 2015 --- May 2019*]{.cvdate}
+***Bachelor of Science -- Environmental Science*** <br> *University of Michigan* `#h(1fr)`{=typst}[*Sep 2015 --- May 2019*]{.cvdate}
 
-## WORK EXPERIENCE {style="page-break-before: always"}
+## WORK EXPERIENCE
 
 ### Washington Department of Ecology \| Shoreline, WA
 
-***Oil Spill Preparedness Planner*** [Nov 2024 -- June 2025]{.cvdate} 
+***Oil Spill Preparedness Planner*** `#h(1fr)`{=typst}[Nov 2024 -- June 2025]{.cvdate} 
 
 - Develop geographic response plans to pre-identify sensitive resources at risk from oil spills and strategies to protect said resources. 
 - Build and maintain collaborative relationships with industry, Tribes, local governments, and other spill response partners throughout the state and region.
 
 ### California Regional Water Quality Control Board \| Riverside, CA
 
-***Environmental Scientist*** [Sep 2021 -- May 2024]{.cvdate} 
+***Environmental Scientist*** `#h(1fr)`{=typst}[Sep 2021 -- May 2024]{.cvdate} 
 
 - Collected, synthesized, analyzed, and reported on water quality data for the Integrated Report pursuant to the Federal Clean Water Act Sections 303(d) and 305(b) which require the listing of impaired waters and development of Total Maximum Daily Loads (TMDLs) for impaired waterbodies. 
 - Performed field water quality sampling for freshwater harmful algal blooms (FHABs) and other common water quality parameters. 
@@ -42,7 +58,7 @@ patlew\@uw.edu
 
 ### California Department of Forestry and Fire Protection (Cal Fire) \| El Cajon, CA
 
-***Environmental Scientist*** [Dec 2019 -- Sep 2021]{.cvdate} 
+***Environmental Scientist*** `#h(1fr)`{=typst}[Dec 2019 -- Sep 2021]{.cvdate} 
 
 - Collected and analyzed data; reported on live fuel moistures critical to predicting fire behavior. 
 - Performed endangered species monitoring during fuel reduction and road dozing/grading activities. 
@@ -50,23 +66,28 @@ patlew\@uw.edu
 
 ### University of California \| San Diego, CA
 
-***Lead Field Research Assistant*** [Jun 2019 -- Oct 2019]{.cvdate} 
+***Lead Field Research Assistant*** `#h(1fr)`{=typst}[Jun 2019 -- Oct 2019]{.cvdate} 
 
 - Performed delineations for invasive Argentine ant populations via GIS/field sampling on San Clemente Island. 
 - Implemented the Argentine ant eradication program and monitored post-treatment impacts on native ant species. 
 - Studied and implemented the theories of island biogeography and invasion ecology.
 
-::: no-print
-## PRESENTATIONS AND WORKSHOPS
+## PUBLICATIONS
+```{=typst}
+#[ #set par(hanging-indent: 2em)
+```
 
-- Talk: [Misadventures with Reproducibility in R](https://github.com/cynthiahqy/rladies-2022-11) (30 Nov 2022, R Ladies Melbourne Meetup)
-- Talk: [Designing R Packages](https://github.com/cynthiahqy/design-r-magic_2022-10) (4 Oct 2022, Monash EBS Data Science Research Software Study Group)
-- Talk: [Quarto Websites as Research Compendiums](https://github.com/cynthiahqy/quarto-wiki-template) (16 Aug 2022, Monash EBS Data Science Research Software Study Group)
-- Workshop: [Writing academic papers with Rmarkdown and friends](https://www.cynthiahqy.com/posts/r-markdown-and-friends/) (9 Aug 2022, Monash University)
+::: {#refs}
 :::
 
-::: print-only
-## References
+```{=typst}
+]
+```
 
-Available upon request
-:::
+## PRESENTATIONS
+
+Lewis, P.G. Investigating the distribution, abundance, and management of nonnative fishes with molecular tools. Oral presentation, Graduate Student Symposium, Seattle, WA, November 2026.
+
+Lewis, P.G. Developing an eDNA mass balance index to estimate reach-wide riverine fish abundances. Oral presentation, Global eDNA Conference, Seattle, WA, October 2026.
+
+Barry B., **Lewis P.G.** 2024 California Integrated Report: Santa Ana Region. Oral presentation, Santa Ana Regional Water Quality Control Board, Anaheim, CA, February 2023.
